@@ -1,0 +1,77 @@
+/* Estilos gerais */
+* {
+  font-family: Arial, sans-serif;
+}
+
+div {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+/* Formulário */
+input, select {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px 0;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* Lista de tarefas */
+.tarefa {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+.tarefa h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.tarefa p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.tarefa span {
+  display: inline-block;
+  background: #e0e0e0;
+  padding: 4px 10px;
+  margin-right: 5px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.tarefa button {
+  background: #f44336;
+  float: right;
+}
+
+.tarefa button:hover {
+  background: #d32f2f;
+}
